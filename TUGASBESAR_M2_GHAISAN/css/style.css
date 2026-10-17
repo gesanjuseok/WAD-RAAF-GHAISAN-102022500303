@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f8;
+    color: #333;
+}
+
+
+nav {
+    background-color: #6f4e37;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-menu a:hover {
+    text-decoration: underline;
+}
+
+
+main {
+    width: 84%;
+    margin: 40px auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.header h1 {
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #777;
+}
+
+
+.btn-tambah {
+    background-color: #6f4e37;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn-tambah:hover {
+    background-color: #543a29;
+}
+
+
+.table-container {
+    background-color: white;
+    border-radius: 8px;
+    overflow-x: auto;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #6f4e37;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background-color: #fafafa;
+}
+
+
+.btn-edit,
+.btn-hapus {
+    display: inline-block;
+    padding: 7px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn-edit {
+    background-color: #f0ad4e;
+    color: white;
+}
+
+.btn-hapus {
+    background-color: #d9534f;
+    color: white;
+}
+
+.btn-edit:hover {
+    background-color: #ec971f;
+}
+
+.btn-hapus:hover {
+    background-color: #c9302c;
+}
+
+
+.form-container {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.form-container h1 {
+    margin-bottom: 8px;
+}
+
+.form-description {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #6f4e37;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.btn-kembali,
+.btn-simpan {
+    padding: 11px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn-kembali {
+    background-color: #777;
+    color: white;
+}
+
+.btn-simpan {
+    background-color: #6f4e37;
+    color: white;
+}
+
+.btn-kembali:hover {
+    background-color: #555;
+}
+
+.btn-simpan:hover {
+    background-color: #543a29;
+}
+/* Tambahan untuk modul Master Meja & Area */
+.actions { white-space: nowrap; }
+.inline-form { display: inline-block; margin-left: 4px; }
+.inline-form .btn-hapus { border: 0; cursor: pointer; font-family: inherit; }
+.error-message { color: #a12622; background: #fde8e7; border: 1px solid #f5c2c0; padding: 12px; border-radius: 6px; margin-bottom: 18px; }
+@media (max-width: 700px) {
+    nav { align-items: flex-start; gap: 16px; flex-direction: column; }
+    .nav-menu { gap: 16px; flex-wrap: wrap; }
+    main { width: 92%; margin: 24px auto; }
+    .header { align-items: flex-start; gap: 18px; flex-direction: column; }
+    th, td { padding: 10px; }
+}
